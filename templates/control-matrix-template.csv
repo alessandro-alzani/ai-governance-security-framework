@@ -1,0 +1,6 @@
+control_id,framework,requirement,control_description,owner,frequency,evidence,status,maturity
+AI-C001,AI Governance,Inventário,"Registrar todo caso de uso de IA com owner, finalidade e dados",AI Governance,Mensal,Inventário aprovado,Parcial,3
+AI-C002,Privacy,Data Minimization,Validar minimização e base legal dos dados usados,DPO,Por caso de uso,Checklist de privacidade,Parcial,3
+AI-C003,Security,Prompt Safety,Aplicar controles contra dados sensíveis em prompts,SecOps,Contínuo,Logs e regras de bloqueio,Planejado,2
+AI-C004,Model Risk,Monitoring,"Monitorar drift, performance e falsos positivos",Data Science,Mensal,Relatório de modelo,Planejado,2
+AI-C005,Third Party,Due Diligence,Avaliar fornecedores de IA antes de contratação,Compras/Jurídico,Por contratação,Questionário de risco,Parcial,3

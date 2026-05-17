@@ -1,0 +1,6 @@
+risk_id,domain,asset,threat,vulnerability,impact,likelihood,inherent_risk,control_owner,treatment,residual_risk,status
+AI-R001,Shadow AI,Prompts corporativos,Uso de ferramenta não aprovada com dado sensível,Ausência de inventário e bloqueio,Alto,Alta,Crítico,AI Governance,Inventariar e criar política de uso,Médio,Aberto
+AI-R002,Model Risk,Modelo de fraude,Decisão incorreta por drift,Monitoramento inexistente,Alto,Média,Alto,Data Science,Implantar monitoramento de drift,Médio,Planejado
+AI-R003,Privacidade,Dataset de treino,Uso de dados pessoais sem base ou minimização,Curadoria fraca do dataset,Alto,Média,Alto,DPO,Revisar base legal e anonimização,Médio,Em tratamento
+AI-R004,Terceiros,API de IA,Exposição de dados a fornecedor,Due diligence insuficiente,Médio,Média,Médio,Compras/Jurídico,Avaliação de fornecedor,Baixo,Aberto
+AI-R005,Segurança,Aplicação com LLM,Prompt injection ou vazamento de contexto,Validação insuficiente de entrada/saída,Alto,Média,Alto,AppSec,Criar controles LLM específicos,Médio,Planejado
